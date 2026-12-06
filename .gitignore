@@ -1,0 +1,28 @@
+# Gradle
+.gradle/
+build/
+out/
+
+# Loom / dev run directory
+run/
+remappedSrc/
+
+# IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+bin/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local tooling and logs
+.dsh-ops/
+*.log
+hs_err_pid*

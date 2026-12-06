@@ -1,0 +1,18 @@
+{
+	"required": true,
+	"minVersion": "0.8",
+	"package": "com.vanillatitlerestore.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"CubeMapMixin",
+		"GuiGraphicsExtractorAccessor",
+		"GuiRenderStateAccessor",
+		"ScreenMixin",
+		"SplashManagerMixin",
+		"SplashRendererMixin",
+		"TitleScreenMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

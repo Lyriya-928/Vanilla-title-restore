@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "vanilla_title_restore",
+	"version": "${version}",
+	"name": "Vanilla Title Restore",
+	"description": "Restores the main menu splash text and panorama, with per-category control over which resource pack provides them.",
+	"authors": [
+		"櫻落逢尾春"
+	],
+	"contact": {
+		"homepage": "https://modrinth.com/project/vtr",
+		"issues": "https://github.com/Lyriya-928/Vanilla-title-restore/issues",
+		"sources": "https://github.com/Lyriya-928/Vanilla-title-restore"
+	},
+	"license": "MIT",
+	"icon": "assets/vanilla_title_restore/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.vanillatitlerestore.VanillaTitleRestore"
+		],
+		"modmenu": [
+			"com.vanillatitlerestore.integration.ModMenuIntegration"
+		]
+	},
+	"mixins": [
+		{
+			"config": "vanilla_title_restore.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": ">=26.1 <26.4",
+		"java": ">=25"
+	},
+	"suggests": {
+		"modmenu": "*"
+	}
+}
